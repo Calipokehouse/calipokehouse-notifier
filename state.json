@@ -1,10 +1,10 @@
 {
-  "was_live": false,
+  "was_live": true,
   "announced_shift_ids": [
     "wednesday-1-2026-11-25",
     "friday-0-2026-11-27",
     "saturday-0-2026-11-28",
     "sunday-0-2026-11-29"
   ],
-  "last_check": "2026-12-02T16:00:24.534780-08:00"
+  "last_check": "2026-12-02T16:10:18.169996-08:00"
 }

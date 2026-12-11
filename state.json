@@ -1,5 +1,5 @@
 {
-  "was_live": true,
+  "was_live": false,
   "announced_shift_ids": [
     "thursday-1-2026-12-03",
     "thursday-2-2026-12-03",
@@ -8,5 +8,5 @@
     "sunday-0-2026-12-06",
     "wednesday-1-2026-12-09"
   ],
-  "last_check": "2026-12-10T16:50:26.677043-08:00"
+  "last_check": "2026-12-10T18:10:20.442312-08:00"
 }
